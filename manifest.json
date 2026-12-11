@@ -1,0 +1,23 @@
+{
+  "name": "Growth Marketing OS",
+  "version": "1.0.0",
+  "skill_count": 15,
+  "specialist_skills": [
+    "growth-strategy",
+    "market-research",
+    "customer-research",
+    "positioning-messaging",
+    "acquisition",
+    "content-marketing",
+    "seo",
+    "paid-advertising",
+    "conversion-optimization",
+    "lifecycle-marketing",
+    "retention",
+    "referral-marketing",
+    "analytics-experimentation",
+    "revenue-optimization"
+  ],
+  "file_count": 42,
+  "description": "Advanced modular AI growth marketing operating system"
+}
